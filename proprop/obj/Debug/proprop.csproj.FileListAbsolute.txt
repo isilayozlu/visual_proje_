@@ -1,0 +1,152 @@
+C:\vs_codes\proprop\proprop\bin\Debug\proprop.exe.config
+C:\vs_codes\proprop\proprop\bin\Debug\proprop.exe
+C:\vs_codes\proprop\proprop\bin\Debug\proprop.pdb
+C:\vs_codes\proprop\proprop\bin\Debug\EntityFramework.dll
+C:\vs_codes\proprop\proprop\bin\Debug\EntityFramework.SqlServer.dll
+C:\vs_codes\proprop\proprop\bin\Debug\System.Data.SQLite.dll
+C:\vs_codes\proprop\proprop\bin\Debug\System.Data.SQLite.EF6.dll
+C:\vs_codes\proprop\proprop\bin\Debug\System.Data.SQLite.Linq.dll
+C:\vs_codes\proprop\proprop\bin\Debug\EntityFramework.xml
+C:\vs_codes\proprop\proprop\bin\Debug\EntityFramework.SqlServer.xml
+C:\vs_codes\proprop\proprop\bin\Debug\System.Data.SQLite.xml
+C:\vs_codes\proprop\proprop\obj\Debug\proprop.csproj.AssemblyReference.cache
+C:\vs_codes\proprop\proprop\obj\Debug\proprop.Form1.resources
+C:\vs_codes\proprop\proprop\obj\Debug\proprop.Form2.resources
+C:\vs_codes\proprop\proprop\obj\Debug\proprop.Form3.resources
+C:\vs_codes\proprop\proprop\obj\Debug\proprop.Form4.resources
+C:\vs_codes\proprop\proprop\obj\Debug\proprop.Form5.resources
+C:\vs_codes\proprop\proprop\obj\Debug\proprop.Form6.resources
+C:\vs_codes\proprop\proprop\obj\Debug\proprop.Properties.Resources.resources
+C:\vs_codes\proprop\proprop\obj\Debug\proprop.UserControl1.resources
+C:\vs_codes\proprop\proprop\obj\Debug\proprop.csproj.GenerateResource.cache
+C:\vs_codes\proprop\proprop\obj\Debug\proprop.csproj.CoreCompileInputs.cache
+C:\vs_codes\proprop\proprop\obj\Debug\proprop.csproj.Up2Date
+C:\vs_codes\proprop\proprop\obj\Debug\proprop.exe
+C:\vs_codes\proprop\proprop\obj\Debug\proprop.pdb
+C:\Users\Garanti\Desktop\proprop\proprop\bin\Debug\proprop.exe.config
+C:\Users\Garanti\Desktop\proprop\proprop\bin\Debug\proprop.exe
+C:\Users\Garanti\Desktop\proprop\proprop\bin\Debug\proprop.pdb
+C:\Users\Garanti\Desktop\proprop\proprop\bin\Debug\EntityFramework.dll
+C:\Users\Garanti\Desktop\proprop\proprop\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Garanti\Desktop\proprop\proprop\bin\Debug\System.Data.SQLite.dll
+C:\Users\Garanti\Desktop\proprop\proprop\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\Garanti\Desktop\proprop\proprop\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\Garanti\Desktop\proprop\proprop\bin\Debug\EntityFramework.xml
+C:\Users\Garanti\Desktop\proprop\proprop\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Garanti\Desktop\proprop\proprop\bin\Debug\System.Data.SQLite.xml
+C:\Users\Garanti\Desktop\proprop\proprop\obj\Debug\proprop.csproj.AssemblyReference.cache
+C:\Users\Garanti\Desktop\proprop\proprop\obj\Debug\proprop.Form1.resources
+C:\Users\Garanti\Desktop\proprop\proprop\obj\Debug\proprop.Form2.resources
+C:\Users\Garanti\Desktop\proprop\proprop\obj\Debug\proprop.Form3.resources
+C:\Users\Garanti\Desktop\proprop\proprop\obj\Debug\proprop.Form4.resources
+C:\Users\Garanti\Desktop\proprop\proprop\obj\Debug\proprop.Form5.resources
+C:\Users\Garanti\Desktop\proprop\proprop\obj\Debug\proprop.Form6.resources
+C:\Users\Garanti\Desktop\proprop\proprop\obj\Debug\proprop.Properties.Resources.resources
+C:\Users\Garanti\Desktop\proprop\proprop\obj\Debug\proprop.UserControl1.resources
+C:\Users\Garanti\Desktop\proprop\proprop\obj\Debug\proprop.csproj.GenerateResource.cache
+C:\Users\Garanti\Desktop\proprop\proprop\obj\Debug\proprop.csproj.CoreCompileInputs.cache
+C:\Users\Garanti\Desktop\proprop\proprop\obj\Debug\proprop.csproj.Up2Date
+C:\Users\Garanti\Desktop\proprop\proprop\obj\Debug\proprop.exe
+C:\Users\Garanti\Desktop\proprop\proprop\obj\Debug\proprop.pdb
+C:\Users\Garanti\Desktop\proprop\proprop\obj\Debug\proprop.exe.config
+C:\Users\mortas\Desktop\proprop (1)\proprop\proprop\bin\Debug\proprop.exe.config
+C:\Users\mortas\Desktop\proprop (1)\proprop\proprop\bin\Debug\proprop.exe
+C:\Users\mortas\Desktop\proprop (1)\proprop\proprop\bin\Debug\proprop.pdb
+C:\Users\mortas\Desktop\proprop (1)\proprop\proprop\bin\Debug\EntityFramework.dll
+C:\Users\mortas\Desktop\proprop (1)\proprop\proprop\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\mortas\Desktop\proprop (1)\proprop\proprop\bin\Debug\System.Data.SQLite.dll
+C:\Users\mortas\Desktop\proprop (1)\proprop\proprop\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\mortas\Desktop\proprop (1)\proprop\proprop\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\mortas\Desktop\proprop (1)\proprop\proprop\bin\Debug\EntityFramework.xml
+C:\Users\mortas\Desktop\proprop (1)\proprop\proprop\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\mortas\Desktop\proprop (1)\proprop\proprop\bin\Debug\System.Data.SQLite.xml
+C:\Users\mortas\Desktop\proprop (1)\proprop\proprop\obj\Debug\proprop.csproj.AssemblyReference.cache
+C:\Users\mortas\Desktop\proprop (1)\proprop\proprop\obj\Debug\proprop.form1.resources
+C:\Users\mortas\Desktop\proprop (1)\proprop\proprop\obj\Debug\proprop.Form2.resources
+C:\Users\mortas\Desktop\proprop (1)\proprop\proprop\obj\Debug\proprop.Form3.resources
+C:\Users\mortas\Desktop\proprop (1)\proprop\proprop\obj\Debug\proprop.Form4.resources
+C:\Users\mortas\Desktop\proprop (1)\proprop\proprop\obj\Debug\proprop.Form5.resources
+C:\Users\mortas\Desktop\proprop (1)\proprop\proprop\obj\Debug\proprop.Form6.resources
+C:\Users\mortas\Desktop\proprop (1)\proprop\proprop\obj\Debug\proprop.Properties.Resources.resources
+C:\Users\mortas\Desktop\proprop (1)\proprop\proprop\obj\Debug\proprop.UserControl1.resources
+C:\Users\mortas\Desktop\proprop (1)\proprop\proprop\obj\Debug\proprop.csproj.GenerateResource.cache
+C:\Users\mortas\Desktop\proprop (1)\proprop\proprop\obj\Debug\proprop.csproj.CoreCompileInputs.cache
+C:\Users\mortas\Desktop\proprop (1)\proprop\proprop\obj\Debug\proprop.csproj.Up2Date
+C:\Users\mortas\Desktop\proprop (1)\proprop\proprop\obj\Debug\proprop.exe
+C:\Users\mortas\Desktop\proprop (1)\proprop\proprop\obj\Debug\proprop.pdb
+C:\Users\nisar\Downloads\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\proprop.exe.config
+C:\Users\nisar\Downloads\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\proprop.exe
+C:\Users\nisar\Downloads\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\proprop.pdb
+C:\Users\nisar\Downloads\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\EntityFramework.dll
+C:\Users\nisar\Downloads\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\nisar\Downloads\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\System.Data.SQLite.dll
+C:\Users\nisar\Downloads\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\nisar\Downloads\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\nisar\Downloads\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\EntityFramework.xml
+C:\Users\nisar\Downloads\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\nisar\Downloads\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\System.Data.SQLite.xml
+C:\Users\nisar\Downloads\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.csproj.AssemblyReference.cache
+C:\Users\nisar\Downloads\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.form1.resources
+C:\Users\nisar\Downloads\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.Form2.resources
+C:\Users\nisar\Downloads\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.Form3.resources
+C:\Users\nisar\Downloads\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.Form4.resources
+C:\Users\nisar\Downloads\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.Form5.resources
+C:\Users\nisar\Downloads\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.Form6.resources
+C:\Users\nisar\Downloads\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.Properties.Resources.resources
+C:\Users\nisar\Downloads\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.UserControl1.resources
+C:\Users\nisar\Downloads\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.csproj.GenerateResource.cache
+C:\Users\nisar\Downloads\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.csproj.CoreCompileInputs.cache
+C:\Users\nisar\Downloads\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.csproj.Up2Date
+C:\Users\nisar\Downloads\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.exe
+C:\Users\nisar\Downloads\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.pdb
+C:\Users\mortas\Desktop\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\proprop.exe.config
+C:\Users\mortas\Desktop\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\proprop.exe
+C:\Users\mortas\Desktop\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\proprop.pdb
+C:\Users\mortas\Desktop\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\EntityFramework.dll
+C:\Users\mortas\Desktop\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\mortas\Desktop\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\System.Data.SQLite.dll
+C:\Users\mortas\Desktop\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\mortas\Desktop\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\mortas\Desktop\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\EntityFramework.xml
+C:\Users\mortas\Desktop\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\mortas\Desktop\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\System.Data.SQLite.xml
+C:\Users\mortas\Desktop\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.csproj.AssemblyReference.cache
+C:\Users\mortas\Desktop\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.exe.config
+C:\Users\mortas\Desktop\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.form1.resources
+C:\Users\mortas\Desktop\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.Form2.resources
+C:\Users\mortas\Desktop\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.Form3.resources
+C:\Users\mortas\Desktop\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.Form4.resources
+C:\Users\mortas\Desktop\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.Form5.resources
+C:\Users\mortas\Desktop\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.Form6.resources
+C:\Users\mortas\Desktop\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.Properties.Resources.resources
+C:\Users\mortas\Desktop\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.UserControl1.resources
+C:\Users\mortas\Desktop\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.csproj.GenerateResource.cache
+C:\Users\mortas\Desktop\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.csproj.CoreCompileInputs.cache
+C:\Users\mortas\Desktop\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.csproj.Up2Date
+C:\Users\mortas\Desktop\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.exe
+C:\Users\mortas\Desktop\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.pdb
+C:\Users\nisar\Downloads\proprop enyeni (3)\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\proprop.exe.config
+C:\Users\nisar\Downloads\proprop enyeni (3)\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\proprop.exe
+C:\Users\nisar\Downloads\proprop enyeni (3)\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\proprop.pdb
+C:\Users\nisar\Downloads\proprop enyeni (3)\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\EntityFramework.dll
+C:\Users\nisar\Downloads\proprop enyeni (3)\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\nisar\Downloads\proprop enyeni (3)\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\System.Data.SQLite.dll
+C:\Users\nisar\Downloads\proprop enyeni (3)\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\nisar\Downloads\proprop enyeni (3)\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\nisar\Downloads\proprop enyeni (3)\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\EntityFramework.xml
+C:\Users\nisar\Downloads\proprop enyeni (3)\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\nisar\Downloads\proprop enyeni (3)\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\bin\Debug\System.Data.SQLite.xml
+C:\Users\nisar\Downloads\proprop enyeni (3)\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.csproj.AssemblyReference.cache
+C:\Users\nisar\Downloads\proprop enyeni (3)\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.form1.resources
+C:\Users\nisar\Downloads\proprop enyeni (3)\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.Form2.resources
+C:\Users\nisar\Downloads\proprop enyeni (3)\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.Form3.resources
+C:\Users\nisar\Downloads\proprop enyeni (3)\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.Form4.resources
+C:\Users\nisar\Downloads\proprop enyeni (3)\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.Form5.resources
+C:\Users\nisar\Downloads\proprop enyeni (3)\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.Form6.resources
+C:\Users\nisar\Downloads\proprop enyeni (3)\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.Properties.Resources.resources
+C:\Users\nisar\Downloads\proprop enyeni (3)\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.UserControl1.resources
+C:\Users\nisar\Downloads\proprop enyeni (3)\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.csproj.GenerateResource.cache
+C:\Users\nisar\Downloads\proprop enyeni (3)\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.csproj.CoreCompileInputs.cache
+C:\Users\nisar\Downloads\proprop enyeni (3)\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.csproj.Up2Date
+C:\Users\nisar\Downloads\proprop enyeni (3)\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.exe
+C:\Users\nisar\Downloads\proprop enyeni (3)\proprop enyeni (2)\proprop enyeni\proprop (1)\proprop\proprop\obj\Debug\proprop.pdb
