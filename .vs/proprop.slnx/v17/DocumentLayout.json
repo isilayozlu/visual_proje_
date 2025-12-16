@@ -1,0 +1,281 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Garanti\\Desktop\\proprop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|c:\\users\\garanti\\desktop\\proprop\\proprop\\form3.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|solutionrelative:proprop\\form3.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|solutionrelative:proprop\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|solutionrelative:proprop\\form3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\form3.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|solutionrelative:proprop\\form3.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|solutionrelative:proprop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|solutionrelative:proprop\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|solutionrelative:proprop\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|solutionrelative:proprop\\form5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|solutionrelative:proprop\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|solutionrelative:proprop\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|solutionrelative:proprop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\usercontrol1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|solutionrelative:proprop\\usercontrol1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|solutionrelative:proprop\\form4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|solutionrelative:proprop\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\usercontrol1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|solutionrelative:proprop\\usercontrol1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4373A0F-C02C-4D44-972E-A7210A7FE0AC}|proprop\\proprop.csproj|solutionrelative:proprop\\form6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form3.resx",
+              "DocumentMoniker": "C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\Form3.resx",
+              "RelativeDocumentMoniker": "proprop\\Form3.resx",
+              "ToolTip": "C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\Form3.resx",
+              "RelativeToolTip": "proprop\\Form3.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-12-15T15:39:51.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form3.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\Form3.Designer.cs",
+              "RelativeDocumentMoniker": "proprop\\Form3.Designer.cs",
+              "ToolTip": "C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\Form3.Designer.cs",
+              "RelativeToolTip": "proprop\\Form3.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T15:39:50.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form3.cs",
+              "DocumentMoniker": "C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\Form3.cs",
+              "RelativeDocumentMoniker": "proprop\\Form3.cs",
+              "ToolTip": "C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\Form3.cs",
+              "RelativeToolTip": "proprop\\Form3.cs",
+              "ViewState": "AgIAAOYAAAAAAAAAAAAswFYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T09:37:56.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\Form1.cs",
+              "RelativeDocumentMoniker": "proprop\\Form1.cs",
+              "ToolTip": "C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\Form1.cs",
+              "RelativeToolTip": "proprop\\Form1.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAiwEgAAACMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T18:21:55.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserControl1.cs",
+              "DocumentMoniker": "C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\UserControl1.cs",
+              "RelativeDocumentMoniker": "proprop\\UserControl1.cs",
+              "ToolTip": "C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\UserControl1.cs",
+              "RelativeToolTip": "proprop\\UserControl1.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAmwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T10:39:31.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserControl1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\UserControl1.cs",
+              "RelativeDocumentMoniker": "proprop\\UserControl1.cs",
+              "ToolTip": "C:\\Users\\mortas\\Desktop\\proprop enyeni (2)\\proprop enyeni\\proprop (1)\\proprop\\proprop\\UserControl1.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\mortas\\Desktop\\proprop enyeni (2)\\proprop enyeni\\proprop (1)\\proprop\\proprop\\UserControl1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T10:39:27.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\Form1.cs",
+              "RelativeDocumentMoniker": "proprop\\Form1.cs",
+              "ToolTip": "C:\\Users\\mortas\\Desktop\\proprop enyeni (2)\\proprop enyeni\\proprop (1)\\proprop\\proprop\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\mortas\\Desktop\\proprop enyeni (2)\\proprop enyeni\\proprop (1)\\proprop\\proprop\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T10:35:10.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\Form2.cs",
+              "RelativeDocumentMoniker": "proprop\\Form2.cs",
+              "ToolTip": "C:\\Users\\mortas\\Desktop\\proprop enyeni (2)\\proprop enyeni\\proprop (1)\\proprop\\proprop\\Form2.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\mortas\\Desktop\\proprop enyeni (2)\\proprop enyeni\\proprop (1)\\proprop\\proprop\\Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T10:35:12.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form3.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\Form3.cs",
+              "RelativeDocumentMoniker": "proprop\\Form3.cs",
+              "ToolTip": "C:\\Users\\mortas\\Desktop\\proprop enyeni (2)\\proprop enyeni\\proprop (1)\\proprop\\proprop\\Form3.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\mortas\\Desktop\\proprop enyeni (2)\\proprop enyeni\\proprop (1)\\proprop\\proprop\\Form3.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T10:35:44.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form4.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\Form4.cs",
+              "RelativeDocumentMoniker": "proprop\\Form4.cs",
+              "ToolTip": "C:\\Users\\mortas\\Desktop\\proprop enyeni (2)\\proprop enyeni\\proprop (1)\\proprop\\proprop\\Form4.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\mortas\\Desktop\\proprop enyeni (2)\\proprop enyeni\\proprop (1)\\proprop\\proprop\\Form4.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T09:28:20.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form5.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\Form5.cs",
+              "RelativeDocumentMoniker": "proprop\\Form5.cs",
+              "ToolTip": "C:\\Users\\mortas\\Desktop\\proprop enyeni (2)\\proprop enyeni\\proprop (1)\\proprop\\proprop\\Form5.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\mortas\\Desktop\\proprop enyeni (2)\\proprop enyeni\\proprop (1)\\proprop\\proprop\\Form5.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T21:20:13.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\Form2.cs",
+              "RelativeDocumentMoniker": "proprop\\Form2.cs",
+              "ToolTip": "C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\Form2.cs",
+              "RelativeToolTip": "proprop\\Form2.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAcwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T10:35:22.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Form4.cs",
+              "DocumentMoniker": "C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\Form4.cs",
+              "RelativeDocumentMoniker": "proprop\\Form4.cs",
+              "ToolTip": "C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\Form4.cs",
+              "RelativeToolTip": "proprop\\Form4.cs",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAAwIAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T09:03:51.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form5.cs",
+              "DocumentMoniker": "C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\Form5.cs",
+              "RelativeDocumentMoniker": "proprop\\Form5.cs",
+              "ToolTip": "C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\Form5.cs",
+              "RelativeToolTip": "proprop\\Form5.cs",
+              "ViewState": "AgIAAMcAAAAAAAAAAAAowMkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T21:26:51.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Form6.cs",
+              "DocumentMoniker": "C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\Form6.cs",
+              "RelativeDocumentMoniker": "proprop\\Form6.cs",
+              "ToolTip": "C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\Form6.cs",
+              "RelativeToolTip": "proprop\\Form6.cs",
+              "ViewState": "AgIAAJIBAAAAAAAAAAAAwJUBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T10:36:10.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form6.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Garanti\\Desktop\\proprop\\proprop\\Form6.cs",
+              "RelativeDocumentMoniker": "proprop\\Form6.cs",
+              "ToolTip": "C:\\Users\\mortas\\Desktop\\proprop enyeni (2)\\proprop enyeni\\proprop (1)\\proprop\\proprop\\Form6.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\mortas\\Desktop\\proprop enyeni (2)\\proprop enyeni\\proprop (1)\\proprop\\proprop\\Form6.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T10:36:09.699Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
